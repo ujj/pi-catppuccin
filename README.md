@@ -16,7 +16,7 @@ Beautiful Catppuccin themes for [Pi Coding Agent](https://github.com/badlogic/pi
 ## Installation
 
 ```bash
-pi install npm:@ujj/pi-catppuccin
+pi install npm:@ujjwalgrover/pi-catppuccin
 ```
 
 ## Usage
