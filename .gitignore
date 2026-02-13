@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Session files
+pi-session-*.html
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Build
+dist/
