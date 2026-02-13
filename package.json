@@ -1,9 +1,13 @@
 {
-  "name": "pi-catppuccin",
+  "name": "@ujj/pi-catppuccin",
   "version": "1.0.0",
   "description": "Beautiful Catppuccin themes for Pi Coding Agent",
   "keywords": ["pi-package"],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ujj/pi-catppuccin.git"
+  },
   "pi": {
     "themes": ["./themes"]
   }
